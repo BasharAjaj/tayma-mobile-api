@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Tayma Mobile API</title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Tayma Mobile API — REST API for building mobile apps on Tayma stores." />
+    <link rel="icon" href="https://tayma.io/favicon.ico" />
+    <style>
+      body { margin: 0; padding: 0; }
+    </style>
+  </head>
+  <body>
+    <!-- Redoc renders the openapi.yaml spec as interactive documentation -->
+    <redoc spec-url="openapi.yaml"
+           hide-download-button="false"
+           expand-responses="200,201"
+           required-props-first="true"
+           theme='{"colors":{"primary":{"main":"#6366f1"}},"typography":{"fontSize":"15px","fontFamily":"Inter, sans-serif"}}'
+    ></redoc>
+
+    <script src="https://cdn.redoc.ly/redoc/latest/bundles/redoc.standalone.js"></script>
+  </body>
+</html>
